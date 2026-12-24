@@ -68,7 +68,7 @@ export function validateIncome(data){
     errors.employment = 'Select your employment status.';
   }
   const inc = Number(data.income);
-  if (!Number.isFinite(inc) || inc < 10000){
+  if (!Number.isFinite(inc) || inc < 0){
     errors.income = 'Enter your monthly income (at least FCFA 10,000).';
   }
   return { ok: Object.keys(errors).length === 0, errors };

